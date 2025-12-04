@@ -1,0 +1,14 @@
+# Ignore Data Files (Too large for GitHub)
+*.parquet
+*.zip
+*.csv
+
+# Keep specific small CSVs if you want (Optional examples)
+!synthetic_vendor_master.csv
+!simulated_current_inventory.csv
+!FINAL_PHASE3_OPTIMIZATION_REPORT.csv
+
+# Ignore System Files
+__pycache__/
+*.pyc
+.DS_Store
